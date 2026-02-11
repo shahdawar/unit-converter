@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>JS Converter
+  </title>
+</head>
+
+<body>
+  <div class="main">
+    <div class="units">
+      <h3 class="firstheading">Units Converter !</h3>
+      <select name="units" id="unt">
+        <option value="select">Select Unit</option>
+        <option value="Speed">Speed</option>
+        <option value="Time">Time</option>
+        <option value="Length">Length</option>
+        <option value="Mass">Mass</option>
+      </select>
+    </div>
+    <div class="uselector">
+
+      <div class="frselect">
+        <input type="number" name="from" class="s1" id="firstScrn" placeholder="enter value"
+          oninput="convert(),converts(),convertss(),convertes()">
+        <select name="select" id="st">
+          <option value="select">Select</option>
+        </select>
+        <select name="funits" id="funt" onchange="convert()">
+          <option value="km/hr">KM/hr</option>
+          <option value="mile/hr">Mile/hr</option>
+          <option value="meter/s">Meter/sec</option>
+          <option value="foot/s">Foot/sec</option>
+        </select>
+        <select name="funits" id="funtsec" onchange="converts()">
+          <option value="ns">Nanosecond</option>
+          <option value="ms">Microsecond</option>
+          <option value="mis">Millisecond</option>
+          <option value="s">Second</option>
+          <option value="m">Minute</option>
+          <option value="h">Hour</option>
+          <option value="d">Day</option>
+          <option value="w">Week</option>
+          <option value="mo">Month</option>
+          <option value="y">Year</option>
+        </select>
+        <select name="funits" id="funttr" onchange="convertss()">
+          <option value="mile">Mile</option>
+          <option value="kilometer">Kilometer</option>
+          <option value="meter">Meter</option>
+          <option value="yard">Yard</option>
+          <option value="foot">Foot</option>
+          <option value="inch">Inch</option>
+          <option value="centimeter">Centimeter</option>
+          <option value="millimeter">Millimeter</option>
+
+        </select>
+        <select name="funits" id="funtqtr" onchange="convertes()">
+          <option value="tone">Tonne</option>
+          <option value="kilo">Kilogram</option>
+          <option value="gram">Gram</option>
+          <option value="miligram">Milligram</option>
+          <option value="microgram">Microgram</option>
+          <option value="pound">Pound</option>
+        </select>
+      </div>
+      <p>=</p>
+      <div class="toselect">
+        <input type="number" name="to" class="s2" id="secondScrn" placeholder="0"
+          onchange="convert(),converts(),convertss(),convertes()">
+        <select name="select" id="stt">
+          <option value="select">Select</option>
+        </select>
+        <select name="tounits" id="tount" onchange="convert()">
+          <option value="km/hr">KM/hr</option>
+          <option value="mile/hr">Mile/hr</option>
+          <option value="meter/s">Meter/sec</option>
+          <option value="foot/s">Foot/sec</option>
+        </select>
+        <select name="tounits" id="tountsec" onchange="converts()">
+          <option value="ns">Nanosecond</option>
+          <option value="ms">Microsecond</option>
+          <option value="mis">Millisecond</option>
+          <option value="s">Second</option>
+          <option value="m">Minute</option>
+          <option value="h">Hour</option>
+          <option value="d">Day</option>
+          <option value="w">Week</option>
+          <option value="mo">Month</option>
+          <option value="y">Year</option>
+        </select>
+        <select name="tounits" id="tounttr" onchange="convertss()">
+          <option value="mile">Mile</option>
+          <option value="kilometer">Kilometer</option>
+          <option value="meter">Meter</option>
+          <option value="yard">Yard</option>
+          <option value="foot">Foot</option>
+          <option value="inch">Inch</option>
+          <option value="centimeter">Centimeter</option>
+          <option value="millimeter">Millimeter</option>
+
+        </select>
+        <select name="tounits" id="tountqtr" onchange="convertes()">
+          <option value="tone">Tonne</option>
+          <option value="kilo">Kilogram</option>
+          <option value="gram">Gram</option>
+          <option value="miligram">Milligram</option>
+          <option value="microgram">Microgram</option>
+          <option value="pound">Pound</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <script src="system.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+body {
+  background-color: rgb(66, 61, 61);
+}
+.main {
+  border: 2px solid black;
+  padding: 20px 50px;
+  width: 30vw;
+  margin: 80px auto;
+  background-color: rgb(156, 153, 153);
+  border-radius: 8px;
+  box-shadow: 3px 3px 16px 0px rgb(232, 217, 217);
+}
+.units {
+  /* border: 2px solid; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.units .firstheading {
+  border: 2px solid;
+  text-align: center;
+  padding: 8px;
+  font-size: 30px;
+  width: fit-content;
+  background-color: rgb(189, 151, 37);
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  border-radius: 8px;
+}
+.units select {
+  /* border: 2px solid rgb(138, 134, 134); */
+  height: 6vh;
+  width: 18.5vw;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.uselector {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 16px;
+  width: fit-content;
+  /* border: 2px solid blue; */
+  /* padding: 6px; */
+  margin: 30px auto;
+  /* background-color: black; */
+
+  /* color: white; */
+  /* border-radius: 12px; */
+}
+.uselector p {
+  font-size: 32px;
+  font-weight: 900;
+}
+.frselect {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  /* border: 1px solid black; */
+}
+.frselect .s1 {
+  width: 13vw;
+  height: 6vh;
+  text-align: center;
+  font-size: 18px;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+}
+.toselect {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+}
+.toselect .s2 {
+  width: 13vw;
+  height: 6vh;
+  text-align: center;
+  font-size: 18px;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+}
+.frselect select {
+  /* border: 2px solid red; */
+  width: 13.5vw;
+  height: 6vh;
+  display: none;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+}
+
+.frselect #st {
+  display: block;
+}
+.toselect select {
+  /* border: 2px solid red; */
+  width: 13.5vw;
+  height: 6vh;
+  display: none;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+}
+.toselect #stt {
+  display: block;
+}
+@media screen and (min-width: 320px) and (max-width: 767px) {
+  .main {
+    width: 75vw;
+  }
+  .units select {
+    width: 30vw;
+    box-sizing: border-box;
+    padding: 6px;
+  }
+  .frselect .s1 {
+    width: 25vw;
+  }
+  .toselect .s2 {
+    width: 25vw;
+  }
+  .frselect select {
+    width: fit-content;
+    padding: 12px;
+  }
+  .toselect select {
+    width: fit-content;
+    padding: 12px;
+  }
+}
